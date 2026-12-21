@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Phoenix Innovative Logo">
+  <defs>
+    <linearGradient id="phoenixRed" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9E111B"/>
+      <stop offset="55%" stop-color="#D9232D"/>
+      <stop offset="100%" stop-color="#FF4D36"/>
+    </linearGradient>
+    <linearGradient id="antiqueGold" x1="16" y1="48" x2="50" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B88B1E"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#F5DF96"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0B132B"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#antiqueGold)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M15 48C15 33 24 20 46 11C42 21 39 27 49 26C42 33 36 37 44 40C35 43 26 45 15 48Z" fill="url(#phoenixRed)"/>
+  <path d="M21 46C23 36 30 27 43 19C38 26 37 31 42 33C35 37 29 41 21 46Z" fill="url(#antiqueGold)"/>
+  <circle cx="43.5" cy="18" r="2.2" fill="#FFFFFF"/>
+</svg>
