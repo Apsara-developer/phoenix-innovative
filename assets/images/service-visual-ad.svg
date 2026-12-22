@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#120826"/>
+      <stop offset="100%" stop-color="#991B1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="540" cy="70" r="110" fill="#F43F5E" fill-opacity="0.16"/>
+  <circle cx="90" cy="300" r="90" fill="#E8C967" fill-opacity="0.1"/>
+  <rect x="145" y="50" width="115" height="180" rx="18" fill="#040817" stroke="#F43F5E" stroke-width="2"/><polygon points="194,124 194,158 222,141" fill="#F43F5E"/><text x="166" y="82" fill="#F9A8D4" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">REELS</text><rect x="286" y="66" width="215" height="148" rx="16" fill="#040817" stroke="#E8C967" stroke-width="2"/><rect x="368" y="116" width="54" height="38" rx="10" fill="#EF4444"/><polygon points="389,125 389,145 407,135" fill="#FFFFFF"/><text x="306" y="94" fill="#E8C967" font-family="Segoe UI, sans-serif" font-size="12" font-weight="700">YOUTUBE VIDEO &amp; SHORTS</text>
+  <rect x="36" y="256" width="260" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.1" stroke="#E8C967" stroke-opacity="0.38"/>
+  <text x="54" y="278" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Visual Advertisement</text>
+  <text x="38" y="318" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">Instagram Reels &amp; YouTube Ads</text>
+</svg>

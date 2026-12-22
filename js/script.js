@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Wedding Album Designing',
       icon: 'bi-journal-album',
-      image: 'assets/images/gallery-graphic.jpg',
+      image: 'assets/images/course-wedding-album.svg',
       description: 'Create refined wedding and event photo albums with studio-grade retouching.',
       software: ['Adobe Photoshop', 'Adobe Illustrator'],
       topics: ['Creative Wedding Layouts', 'Masking Techniques', 'Colour Correction', 'Professional Album Design']
@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Basic Video Editing',
       icon: 'bi-film',
-      image: 'assets/images/gallery-animation.svg',
+      image: 'assets/images/course-video-basic.svg',
       description: 'Learn foundational timeline editing, clean cuts, audio balancing, and exporting.',
       software: ['Adobe Photoshop', 'Adobe Premiere Pro'],
       topics: ['Basic Editing and Cuts', 'Transitions', 'Titles, Audio and Exporting']
@@ -37,7 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Advanced Video Editing',
       icon: 'bi-camera-reels-fill',
-      image: 'assets/images/gallery-animation.svg',
+      image: 'assets/images/course-video-adv.svg',
       description: 'Combine multi-layer editing with transitions, effects, and visual compositing.',
       software: ['Adobe Photoshop', 'Adobe Premiere Pro', 'Adobe After Effects'],
       topics: ['Transitions and Effects', 'Compositing', 'Motion Graphics']
@@ -45,7 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Advertisement Creation',
       icon: 'bi-megaphone-fill',
-      image: 'assets/images/gallery-graphic.jpg',
+      image: 'assets/images/course-ad-creation.svg',
       description: 'Produce commercial, product, and social media advertisement videos for brands.',
       software: ['Adobe After Effects', 'Adobe Premiere Pro', 'Photoshop'],
       topics: ['Corporate Advertisements', 'Social Media Ads', 'Product Advertisements', 'Branding Videos']
@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Short Film Making',
       icon: 'bi-camera-video-fill',
-      image: 'assets/images/gallery-students.jpg',
+      image: 'assets/images/course-short-film.svg',
       description: 'Experience end-to-end filmmaking from script and lighting to shooting and editing.',
       software: [],
       topics: ['Camera Handling', 'Lighting Setup', 'Script Writing', 'Direction', 'Shooting Practice', 'Editing and Short Film Production']
@@ -61,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Visual Effects (VFX)',
       icon: 'bi-stars',
-      image: 'assets/images/gallery-animation.svg',
+      image: 'assets/images/course-vfx.svg',
       description: 'Build cinematic visual effects, compositing workflows, and professional colour grading.',
       software: ['Adobe Photoshop', 'Adobe Premiere Pro', 'Adobe After Effects', 'DaVinci Resolve'],
       topics: ['Visual Effects & Compositing', 'Motion Graphics', 'Colour Grading']
@@ -80,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'C / C++',
       icon: 'bi-terminal-fill',
-      image: 'assets/images/gallery-students.jpg',
+      image: 'assets/images/course-cpp.svg',
       description: 'Build strong programming logic, memory handling, and object-oriented foundations.',
       software: [],
       topics: ['Programming Fundamentals', 'Control Structures', 'Functions and Pointers', 'Object-Oriented Programming', 'File Handling']
@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Python',
       icon: 'bi-filetype-py',
-      image: 'assets/images/gallery-students.jpg',
+      image: 'assets/images/course-python.svg',
       description: 'Learn clean, versatile Python programming from fundamentals to OOP and modules.',
       software: [],
       topics: ['Python Basics', 'Data Structures', 'OOP and Modules', 'File Handling']
@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Java / C#',
       icon: 'bi-cup-hot-fill',
-      image: 'assets/images/gallery-students.jpg',
+      image: 'assets/images/course-java.svg',
       description: 'Master structured object-oriented application development and multithreading.',
       software: [],
       topics: ['Core Java Basics', 'OOP Concepts', 'Collections', 'Exception Handling', 'File I/O', 'Multithreading']
@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'UI/UX Design',
       icon: 'bi-bezier2',
-      image: 'assets/images/gallery-web.jpg',
+      image: 'assets/images/course-uiux.svg',
       description: 'Design user-centered digital interfaces, wireframes, and interactive prototypes.',
       software: [],
       topics: ['UI Design Principles', 'Figma / Adobe XD', 'Prototyping', 'User Research']
@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Data Science',
       icon: 'bi-bar-chart-line-fill',
-      image: 'assets/images/gallery-students.jpg',
+      image: 'assets/images/course-data-science.svg',
       description: 'Analyze datasets, uncover insights, and learn foundational machine learning.',
       software: [],
       topics: ['Python for Data Science', 'Data Analysis', 'Machine Learning Basics', 'Data Visualization']
@@ -120,7 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'AI / ML',
       icon: 'bi-cpu-fill',
-      image: 'assets/images/gallery-students.jpg',
+      image: 'assets/images/course-aiml.svg',
       description: 'Explore machine learning algorithms, model training, evaluation, and deep learning basics.',
       software: [],
       topics: ['Python for AI/ML', 'Machine Learning Algorithms', 'Deep Learning Basics', 'Model Training and Evaluation']
@@ -128,7 +128,7 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       title: 'Full Stack Development',
       icon: 'bi-layers-fill',
-      image: 'assets/images/gallery-web.jpg',
+      image: 'assets/images/course-fullstack.svg',
       description: 'Build complete web applications spanning frontend, backend, and database integration.',
       software: [],
       topics: ['Frontend and Backend', 'Database Integration', 'Real-time Projects']
@@ -142,30 +142,27 @@ document.addEventListener('DOMContentLoaded', () => {
       topics: ['HTML', 'CSS', 'JavaScript', 'Responsive Design', 'Frontend and Backend Fundamentals']
     },
     {
-      title: 'Tally Course',
+      title: 'Accounting (Tally)',
       icon: 'bi-calculator-fill',
-      image: 'assets/images/about-studio.jpg',
-      description: 'Gain practical computerized accounting, GST, payroll, and inventory reporting skills.',
-      software: [],
-      topics: ['Accounting Fundamentals', 'GST', 'Payroll', 'Inventory', 'Financial Reports', 'Real-time Business Training']
+      image: 'assets/images/course-accounting-tally.svg',
+      description: 'Learn practical accounting fundamentals, financial transactions, bookkeeping, ledger management, inventory management and business accounting using Tally software.',
+      software: ['Tally'],
+      topics: [
+        '1. Fundamentals of Accounting',
+        '2. Journal Entries',
+        '3. Ledger Management',
+        '4. Debit and Credit',
+        '5. Trial Balance',
+        '6. Profit and Loss Account',
+        '7. Balance Sheet',
+        '8. GST Basics',
+        '9. Inventory Management',
+        '10. Tally Software Practical Training'
+      ]
     }
   ];
 
-  const CAD_COURSES = [
-    { title: 'AutoCAD', icon: 'bi-rulers', image: 'assets/images/gallery-cad.jpg', description: 'Precision 2D drafting, isometric layouts, and 3D CAD modeling fundamentals.', topics: ['2D Drafting & Annotation', 'Layers & Blocks', 'Isometric & 3D Modeling'] },
-    { title: 'PRO E', icon: 'bi-gear-wide-connected', image: 'assets/images/gallery-cad.jpg', description: 'Parametric 3D solid modeling, assembly design, and engineering detailing.', topics: ['Sketcher & Part Modeling', 'Assembly Design', 'Drafting & Detailing'] },
-    { title: 'CATIA', icon: 'bi-box-seam-fill', image: 'assets/images/gallery-cad.jpg', description: 'Surface and solid modeling for automotive and mechanical product design.', topics: ['Part & Surface Design', 'Assembly Workbench', 'Drafting & Kinematics'] },
-    { title: 'ANSYS', icon: 'bi-activity', image: 'assets/images/gallery-cad.jpg', description: 'Finite Element Analysis (FEA) for structural and thermal engineering simulation.', topics: ['Meshing & Boundary Setup', 'Structural & Thermal Analysis', 'Results Evaluation'] },
-    { title: 'ArchiCAD', icon: 'bi-building', image: 'assets/images/gallery-cad.jpg', description: 'Architectural BIM modeling for floor plans, elevations, and 3D views.', topics: ['2D/3D Building Elements', 'Sections & Elevations', 'BIM Documentation'] },
-    { title: 'Inventor', icon: 'bi-nut-fill', image: 'assets/images/gallery-cad.jpg', description: 'Mechanical 3D CAD, sheet metal design, and assembly workflows.', topics: ['Parametric Part Modeling', 'Sheet Metal & Assemblies', 'Engineering Drawings'] },
-    { title: 'MATLAB', icon: 'bi-graph-up-arrow', image: 'assets/images/gallery-cad.jpg', description: 'Numerical computing, matrix operations, plotting, and engineering scripting.', topics: ['Matrix & Array Operations', '2D/3D Data Plotting', 'Engineering Scripting'] },
-    { title: 'CREO', icon: 'bi-tools', image: 'assets/images/gallery-cad.jpg', description: '3D parametric product design, surfacing, and manufacturing assemblies.', topics: ['3D Solid Modeling', 'Surface & Sheet Metal', 'Assembly & Drafting'] },
-    { title: 'Revit MEP', icon: 'bi-lightning-charge-fill', image: 'assets/images/gallery-cad.jpg', description: 'Mechanical, Electrical, and Plumbing BIM coordination for buildings.', topics: ['HVAC & Piping Systems', 'Electrical & Plumbing Layouts', 'MEP Coordination'] },
-    { title: 'STAAD.PRO', icon: 'bi-diagram-3-fill', image: 'assets/images/gallery-cad.jpg', description: 'Structural analysis and design for RCC, steel, and civil structures.', topics: ['Structural Modeling', 'Load Combinations & Analysis', 'Concrete & Steel Design'] },
-    { title: 'Revit Architecture', icon: 'bi-houses-fill', image: 'assets/images/gallery-cad.jpg', description: 'Architectural BIM workflows from conceptual massing to construction sheets.', topics: ['Architectural Modeling', 'Families & Rendering', 'Schedules & Sheets'] },
-    { title: 'Primavera', icon: 'bi-calendar2-check-fill', image: 'assets/images/gallery-cad.jpg', description: 'Project planning, scheduling, and resource tracking for engineering projects.', topics: ['WBS & Activity Scheduling', 'Resource & Cost Tracking', 'Project Reporting'] },
-    { title: 'PLC', icon: 'bi-hdd-rack-fill', image: 'assets/images/gallery-cad.jpg', description: 'Industrial automation fundamentals, ladder logic, and control workflows.', topics: ['PLC Architecture', 'Ladder Logic Programming', 'Timers, Counters & I/O'] }
-  ];
+  const ALL_COURSES = [...ANIMATION_COURSES, ...SOFTWARE_COURSES];
 
   // ==================== 11 INTERNSHIP DOMAINS ====================
   const INTERNSHIPS = [
@@ -360,15 +357,73 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ==================== SERVICES & CAREERS ====================
   const SERVICES = [
-    { title: 'Visual Advertisement', icon: 'bi-megaphone-fill', description: 'Commercial video ads, motion graphics, and digital promos crafted for strong brand visibility.' },
-    { title: 'Website Design', icon: 'bi-window-sidebar', description: 'Clean, modern, mobile-responsive website interfaces tailored to represent your business.' },
-    { title: 'Website Development', icon: 'bi-code-slash', description: 'Fast-loading, structured websites built with clean HTML5, CSS3, JavaScript, and modern standards.' },
-    { title: 'Web Hosting', icon: 'bi-hdd-network-fill', description: 'Domain setup, SSL security configuration, and dependable web hosting management.' },
-    { title: 'Graphic Design', icon: 'bi-vector-pen', description: 'High-impact print and digital visuals for marketing campaigns, social media, and events.' },
-    { title: 'Logo Design', icon: 'bi-gem', description: 'Distinctive brand marks and visual identities crafted to make your organization memorable.' },
-    { title: 'Poster Design', icon: 'bi-file-earmark-richtext-fill', description: 'Eye-catching promotional, event, and retail posters with clear visual hierarchy.' },
-    { title: 'Brochure Design', icon: 'bi-book-half', description: 'Structured, print-ready corporate brochures, catalogues, and informational flyers.' },
-    { title: 'Album Design', icon: 'bi-images', description: 'Custom wedding and event photo albums with refined retouching and creative layouts.' }
+    {
+      title: 'Visual Advertisement',
+      icon: 'bi-megaphone-fill',
+      image: 'assets/images/service-visual-ad.svg',
+      badge: 'Short & Long-Form Video',
+      description: 'Commercial video ads, motion graphics, and digital promotions crafted for strong brand visibility.',
+      videoSectionTitle: 'OUR VIDEO ADVERTISING SERVICES',
+      videoServices: [
+        { label: 'A. Instagram Reels Creation', icon: 'bi-instagram', detail: 'Creative and engaging short-form Instagram Reels for businesses, brands, promotions and social media marketing.' },
+        { label: 'B. YouTube Video Creation', icon: 'bi-youtube', detail: 'Professional YouTube videos for business promotions, advertisements, product showcases and brand awareness.' },
+        { label: 'C. YouTube Shorts', icon: 'bi-phone-fill', detail: 'Short promotional videos optimised for YouTube Shorts.' },
+        { label: 'D. Social Media Video Ads', icon: 'bi-badge-ad-fill', detail: 'Promotional video advertisements for social media platforms.' },
+        { label: 'E. Product and Business Promotional Videos', icon: 'bi-bag-check-fill', detail: 'Creative videos to showcase products, services and businesses.' },
+        { label: 'F. Motion Graphics', icon: 'bi-stars', detail: 'Animated graphics, text animations and visual effects for promotional content.' }
+      ],
+      whatsappMessage: 'Hello Phoenix Innovative! I would like to enquire about your Visual Advertisement service (Instagram Reels, YouTube Videos, Shorts & Promotional Videos). Please share the details. Thank you!'
+    },
+    {
+      title: 'Corporate Designing',
+      icon: 'bi-palette-fill',
+      image: 'assets/images/gallery-graphic.jpg',
+      badge: 'Brand & Print Suite',
+      description: 'Professional corporate graphic design solutions for businesses, brands and organizations, including logo design, poster design and brochure design.',
+      wrapperTitle: 'CORPORATE GRAPHIC DESIGN SERVICES',
+      subServices: [
+        {
+          label: 'LOGO DESIGN',
+          icon: 'bi-gem',
+          detail: 'Distinctive brand logos and visual identities designed to make businesses and organizations memorable.'
+        },
+        {
+          label: 'POSTER DESIGN',
+          icon: 'bi-file-earmark-richtext-fill',
+          detail: 'Eye-catching promotional, event and marketing posters with creative layouts and clear visual hierarchy.'
+        },
+        {
+          label: 'BROCHURE DESIGN',
+          icon: 'bi-book-half',
+          detail: 'Professional brochures, business catalogues and promotional materials with attractive, organized layouts.'
+        }
+      ],
+      whatsappMessage: 'Hello Phoenix Innovative! I would like to enquire about your Corporate Designing service (Logo Design, Poster Design, or Brochure Design). Please share the details. Thank you!'
+    },
+    {
+      title: 'Website Design',
+      icon: 'bi-window-sidebar',
+      image: 'assets/images/gallery-web.jpg',
+      badge: 'Responsive Web UI',
+      description: 'Clean, modern, mobile-responsive website interfaces tailored to represent businesses.',
+      whatsappMessage: 'Hello Phoenix Innovative! I would like to enquire about your Website Design service. Please share the details. Thank you!'
+    },
+    {
+      title: 'Wedding Album Designing',
+      icon: 'bi-images',
+      image: 'assets/images/course-wedding-album.svg',
+      badge: 'Creative Print & Albums',
+      description: 'Beautifully designed wedding and event photo albums with professional photo retouching, creative layouts and premium presentation.',
+      whatsappMessage: 'Hello Phoenix Innovative! I would like to enquire about your Wedding Album Designing service. Please share the details. Thank you!'
+    },
+    {
+      title: 'Video Editing',
+      icon: 'bi-film',
+      image: 'assets/images/course-video-adv.svg',
+      badge: 'Post-Production',
+      description: 'Professional video editing for promotional videos, business advertisements, weddings, events and social media content, including transitions, effects, audio editing and polished final output.',
+      whatsappMessage: 'Hello Phoenix Innovative! I would like to enquire about your Video Editing service. Please share the details. Thank you!'
+    }
   ];
 
   const CAREERS = [
@@ -386,110 +441,216 @@ document.addEventListener('DOMContentLoaded', () => {
     { title: 'Content Creator', icon: 'bi-camera-video-fill' }
   ];
 
-  // ==================== RENDER COURSES ====================
-  function renderCourseCard(course, categoryLabel, categoryKey, index) {
+  // ==================== RENDER COURSES (FLAT LIST, VIEW DETAILS + WHATSAPP) ====================
+  function getCourseSlug(title) {
+    return title
+      .toLowerCase()
+      .replace(/c\s*\/\s*c\+\+/g, 'c-cpp')
+      .replace(/java\s*\/\s*c#/g, 'java-csharp')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+  }
+
+  function renderCourseCard(course, index) {
+    const slug = getCourseSlug(course.title);
+    const detailUrl = `course-detail.html?course=${encodeURIComponent(slug)}`;
+    const waText = `Hello, I would like to enquire about the ${course.title} course at Phoenix Innovative Computer Education Center.`;
+    const waUrl = `https://wa.me/919942202718?text=${encodeURIComponent(waText)}`;
     const softwareHtml = course.software && course.software.length
       ? `<div class="mb-2"><span class="small fw-semibold text-navy d-block mb-1">Software:</span><div class="d-flex flex-wrap gap-1">${course.software.map(s => `<span class="software-pill">${s}</span>`).join('')}</div></div>`
       : '';
     const topicsHtml = course.topics.map(t => `<li><i class="bi bi-check2-circle"></i><span>${t}</span></li>`).join('');
 
     return `
-      <div class="col-md-6 col-lg-4 col-xl-3 course-item reveal-up" data-category="${categoryKey}" data-title="${course.title.toLowerCase()}" style="--delay: ${(index % 4) * 0.05}s;">
+      <div class="col-md-6 col-lg-4 col-xl-3 course-item reveal-up" data-title="${course.title.toLowerCase()}" style="--delay: ${(index % 4) * 0.05}s;">
         <div class="course-card">
-          <div class="course-card-banner">
+          <a href="${detailUrl}" class="course-card-banner d-block text-decoration-none">
             <img src="${course.image}" alt="${course.title} Course" loading="lazy">
             <div class="course-banner-overlay">
-              <span class="badge bg-navy border border-warning border-opacity-50 text-gold-light">${categoryLabel}</span>
+              <span class="badge bg-navy border border-warning border-opacity-50 text-gold-light">Professional Course</span>
               <span class="course-icon-badge"><i class="bi ${course.icon}"></i></span>
             </div>
-          </div>
+          </a>
           <div class="course-card-body">
-            <h4 class="h5 fw-bold text-navy mb-2">${course.title}</h4>
+            <h4 class="h5 fw-bold text-navy mb-2">
+              <a href="${detailUrl}" class="text-navy text-decoration-none">${course.title}</a>
+            </h4>
             <p class="small text-muted mb-2">${course.description}</p>
             ${softwareHtml}
             <p class="small fw-semibold text-navy mb-1">Topics:</p>
             <ul class="course-topics-list flex-grow-1">${topicsHtml}</ul>
-            <a href="contact.html?course=${encodeURIComponent(course.title)}" class="btn btn-phoenix btn-sm rounded-pill w-100 py-2">
-              <i class="bi bi-whatsapp me-1"></i>Enquire Now
-            </a>
+            <div class="d-flex gap-2">
+              <a href="${detailUrl}" class="btn btn-outline-navy btn-sm rounded-pill flex-fill py-2">
+                View Details
+              </a>
+              <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-phoenix btn-sm rounded-pill flex-fill py-2">
+                <i class="bi bi-whatsapp me-1"></i>Enquire Now
+              </a>
+            </div>
           </div>
         </div>
       </div>
     `;
   }
 
-  const animGrid = document.getElementById('animationCoursesGrid');
-  const softGrid = document.getElementById('softwareCoursesGrid');
-  const cadGrid = document.getElementById('cadCoursesGrid');
+  const coursesGrid = document.getElementById('coursesGrid');
+  if (coursesGrid) {
+    coursesGrid.innerHTML = ALL_COURSES.map((c, i) => renderCourseCard(c, i)).join('');
+  }
 
-  if (animGrid) animGrid.innerHTML = ANIMATION_COURSES.map((c, i) => renderCourseCard(c, 'Animation', 'animation', i)).join('');
-  if (softGrid) softGrid.innerHTML = SOFTWARE_COURSES.map((c, i) => renderCourseCard(c, 'Software', 'software', i)).join('');
-  if (cadGrid) cadGrid.innerHTML = CAD_COURSES.map((c, i) => renderCourseCard(c, 'CAD', 'cad', i)).join('');
+  // ==================== COURSE DETAIL PAGE RENDERER ====================
+  const courseDetailHero = document.getElementById('courseDetailHero');
+  if (courseDetailHero) {
+    const requestedSlug = (new URLSearchParams(window.location.search).get('course') || '').trim().toLowerCase();
+    const matchedCourse = ALL_COURSES.find(c => getCourseSlug(c.title) === requestedSlug || c.title.toLowerCase() === requestedSlug);
+    const notFoundBox = document.getElementById('courseNotFoundBox');
+    const detailContent = document.getElementById('courseDetailContent');
 
-  const filterBtns = document.querySelectorAll('.btn-filter');
+    if (!matchedCourse) {
+      courseDetailHero.classList.add('d-none');
+      detailContent?.classList.add('d-none');
+      notFoundBox?.classList.remove('d-none');
+    } else {
+      document.title = `${matchedCourse.title} | Phoenix Innovative Computer Education Center`;
+      document.getElementById('detailTitle').textContent = matchedCourse.title;
+      document.getElementById('detailDescription').textContent = matchedCourse.description;
+      document.getElementById('detailCtaTitle').textContent = matchedCourse.title;
+
+      const detailImg = document.getElementById('detailImage');
+      if (detailImg) {
+        detailImg.src = matchedCourse.image;
+        detailImg.alt = `${matchedCourse.title} at Phoenix Innovative`;
+      }
+
+      const toolsText = matchedCourse.software && matchedCourse.software.length
+        ? ` using ${matchedCourse.software.join(', ')}`
+        : '';
+      document.getElementById('detailIntro').textContent =
+        `The ${matchedCourse.title} program at Phoenix Innovative Computer Education Center (Rajapalayam) is designed to help students build strong practical skills${toolsText}. Through guided lab sessions, real-world exercises, and 1-on-1 mentoring, learners gain hands-on confidence in every core concept.`;
+
+      const cleanTopics = matchedCourse.topics.map(t => t.replace(/^\d+\.\s*/, ''));
+      document.getElementById('detailTopicsList').innerHTML = matchedCourse.topics
+        .map(t => `<li><i class="bi bi-check2-circle"></i><span>${t}</span></li>`)
+        .join('');
+
+      document.getElementById('detailLearnList').innerHTML = cleanTopics
+        .slice(0, 5)
+        .map(t => `<li><i class="bi bi-check2-circle"></i><span>Practical mastery of ${t} through hands-on exercises.</span></li>`)
+        .join('');
+
+      const swWrap = document.getElementById('detailSoftwareWrap');
+      const swList = document.getElementById('detailSoftwareList');
+      if (matchedCourse.software && matchedCourse.software.length) {
+        swList.innerHTML = matchedCourse.software
+          .map(s => `<span class="tech-pill px-3 py-2">${s}</span>`)
+          .join('');
+      } else {
+        swWrap?.classList.add('d-none');
+      }
+
+      document.getElementById('detailSkillsList').innerHTML = [
+        `Hands-on proficiency in ${matchedCourse.title} workflows`,
+        'Ability to complete practical assignments and mini-projects independently',
+        'Structured problem-solving and portfolio-ready output'
+      ].map(s => `<li><i class="bi bi-check2-circle"></i><span>${s}</span></li>`).join('');
+
+      const waMsg = `Hello, I would like to enquire about the ${matchedCourse.title} course at Phoenix Innovative Computer Education Center.`;
+      const waHref = `https://wa.me/919942202718?text=${encodeURIComponent(waMsg)}`;
+      document.getElementById('detailEnquireBtn').href = waHref;
+      document.getElementById('detailEnquireBtnBottom').href = waHref;
+    }
+  }
+
   const searchInput = document.getElementById('courseSearchInput');
-  const animBlock = document.getElementById('animationCoursesBlock');
-  const softBlock = document.getElementById('softwareCoursesBlock');
-  const cadBlock = document.getElementById('cadCoursesBlock');
   const noCoursesMsg = document.getElementById('noCoursesMessage');
   const resetFilterBtn = document.getElementById('resetCourseFilterBtn');
-  let activeCourseFilter = 'all';
 
-  function applyCourseFilter() {
+  function applyCourseSearch() {
     const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
-    let countA = 0, countB = 0, countC = 0;
+    let visibleCount = 0;
 
     document.querySelectorAll('.course-item').forEach(el => {
-      const cat = el.dataset.category;
       const title = el.dataset.title || '';
-      const visible = (activeCourseFilter === 'all' || activeCourseFilter === cat) && (!q || title.includes(q));
+      const visible = !q || title.includes(q);
       el.classList.toggle('d-none', !visible);
       if (visible) {
         el.classList.add('is-visible');
-        if (cat === 'animation') countA++;
-        if (cat === 'software') countB++;
-        if (cat === 'cad') countC++;
+        visibleCount++;
       }
     });
 
-    if (animBlock) animBlock.classList.toggle('d-none', countA === 0);
-    if (softBlock) softBlock.classList.toggle('d-none', countB === 0);
-    if (cadBlock) cadBlock.classList.toggle('d-none', countC === 0);
-    if (noCoursesMsg) noCoursesMsg.classList.toggle('d-none', countA + countB + countC > 0);
+    if (noCoursesMsg) noCoursesMsg.classList.toggle('d-none', visibleCount > 0);
   }
 
-  filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-      filterBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      activeCourseFilter = btn.dataset.filter;
-      applyCourseFilter();
-    });
-  });
-
-  searchInput?.addEventListener('input', applyCourseFilter);
+  searchInput?.addEventListener('input', applyCourseSearch);
   resetFilterBtn?.addEventListener('click', () => {
-    activeCourseFilter = 'all';
     if (searchInput) searchInput.value = '';
-    filterBtns.forEach(b => b.classList.toggle('active', b.dataset.filter === 'all'));
-    applyCourseFilter();
+    applyCourseSearch();
   });
 
-  // ==================== RENDER SERVICES ====================
+  // ==================== RENDER SERVICES (EXACTLY 5 MAIN CARDS, COURSE-CARD STRUCTURE) ====================
   const servicesGrid = document.getElementById('servicesGrid');
   if (servicesGrid) {
-    servicesGrid.innerHTML = SERVICES.map((svc, idx) => `
-      <div class="col-sm-6 col-lg-4 reveal-up" style="--delay: ${(idx % 3) * 0.06}s;">
-        <div class="service-card d-flex flex-column">
-          <div class="service-icon-box"><i class="bi ${svc.icon}"></i></div>
-          <h3 class="h5 fw-bold text-navy mb-2">${svc.title}</h3>
-          <p class="text-muted small mb-3 flex-grow-1">${svc.description}</p>
-          <a href="contact.html?course=${encodeURIComponent(svc.title + ' (Service)')}" class="btn btn-outline-navy btn-sm rounded-pill align-self-start px-3">
-            Enquire Now <i class="bi bi-arrow-right ms-1"></i>
-          </a>
+    servicesGrid.innerHTML = SERVICES.map((svc, idx) => {
+      const videoServicesHtml = svc.videoServices && svc.videoServices.length
+        ? `<div class="corporate-subservices-wrapper mb-3">
+            <div class="small fw-bold text-navy text-uppercase tracking-wide">${svc.videoSectionTitle}</div>
+            <div class="video-services-grid">
+              ${svc.videoServices.map(v => `
+                <div class="video-service-item">
+                  <span class="video-service-icon"><i class="bi ${v.icon}"></i></span>
+                  <div>
+                    <div class="fw-bold text-navy small">${v.label}</div>
+                    <div class="text-muted small">${v.detail}</div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>`
+        : '';
+
+      const subServicesHtml = svc.subServices && svc.subServices.length
+        ? `<div class="corporate-subservices-wrapper mb-3">
+            <div class="small fw-bold text-navy text-uppercase">${svc.wrapperTitle}</div>
+            ${svc.subServices.map(sub => `
+              <div class="corporate-subservice-box">
+                <span class="corporate-subservice-icon"><i class="bi ${sub.icon}"></i></span>
+                <div>
+                  <div class="fw-bold text-navy small">${sub.label}</div>
+                  <div class="text-muted small">${sub.detail}</div>
+                </div>
+              </div>
+            `).join('')}
+          </div>`
+        : '';
+
+      const waUrl = `https://wa.me/919942202718?text=${encodeURIComponent(svc.whatsappMessage)}`;
+
+      return `
+        <div class="reveal-up" style="--delay: ${(idx % 2) * 0.08}s;">
+          <div class="service-card d-flex flex-column">
+            <div class="course-card-banner">
+              <img src="${svc.image}" alt="${svc.title} Service" loading="lazy">
+              <div class="course-banner-overlay">
+                <span class="badge bg-navy border border-warning border-opacity-50 text-gold-light">${svc.badge}</span>
+                <span class="course-icon-badge"><i class="bi ${svc.icon}"></i></span>
+              </div>
+            </div>
+            <div class="service-card-body">
+              <h3 class="h4 fw-bold text-navy mb-2">${svc.title}</h3>
+              <p class="text-muted small mb-3">${svc.description}</p>
+              ${videoServicesHtml}
+              ${subServicesHtml}
+              <div class="pt-1">
+                <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm rounded-pill px-4 py-2">
+                  <i class="bi bi-whatsapp me-1"></i>Enquire Now
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
-      </div>
-    `).join('');
+      `;
+    }).join('');
   }
 
   // ==================== RENDER CAREERS ====================
@@ -601,9 +762,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const courseSelect = document.getElementById('courseSelect');
   if (courseSelect) {
     const groups = [
-      { label: 'Animation Courses', items: ANIMATION_COURSES.map(c => c.title) },
-      { label: 'Software Courses', items: SOFTWARE_COURSES.map(c => c.title) },
-      { label: 'CAD Courses', items: CAD_COURSES.map(c => c.title) },
+      { label: 'Professional Courses', items: ALL_COURSES.map(c => c.title) },
       { label: 'Professional Services', items: SERVICES.map(s => `${s.title} (Service)`) }
     ];
     groups.forEach(group => {

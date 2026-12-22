@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A0F0A"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="540" cy="70" r="110" fill="#FB923C" fill-opacity="0.16"/>
+  <circle cx="90" cy="300" r="90" fill="#E8C967" fill-opacity="0.1"/>
+  <rect x="140" y="58" width="360" height="168" rx="14" fill="#090D16" stroke="#FB923C" stroke-opacity="0.5"/><text x="175" y="132" fill="#FB923C" font-family="Consolas, monospace" font-size="44" font-weight="700">Java / C#</text><text x="175" y="172" fill="#FDE68A" font-family="Consolas, monospace" font-size="18">public class PhoenixApp {}</text>
+  <rect x="36" y="256" width="260" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.1" stroke="#E8C967" stroke-opacity="0.38"/>
+  <text x="54" y="278" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Java / C#</text>
+  <text x="38" y="318" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">Core Java, OOP &amp; Multithreading</text>
+</svg>

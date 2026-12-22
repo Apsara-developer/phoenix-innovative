@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Professional Courses | Phoenix Innovative Computer Education Center — Rajapalayam</title>
-  <meta name="description" content="Explore 30 professional courses at Phoenix Innovative Computer Education Center, Rajapalayam: Animation Courses, Software Courses (Python, Java, AI/ML, Full Stack, Tally), and CAD Courses.">
-  <link rel="icon" type="image/svg+xml" href="assets/logo/logo.svg">
+  <meta name="description" content="Explore professional courses at Phoenix Innovative Computer Education Center, Rajapalayam: Graphic Designing, Wedding Album Designing, Video Editing, VFX, 3D Animation, Python, Java, AI/ML, Full Stack, Web Designing & Accounting (Tally).">
+  <link rel="icon" type="image/jpeg" href="assets/logo/phoenix-logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
   <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark sticky-top phoenix-navbar">
     <div class="container">
       <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
-        <img src="assets/logo/logo.svg" alt="Phoenix Innovative Logo" width="42" height="42">
+        <img src="assets/logo/phoenix-logo.jpg" alt="Phoenix Innovative Logo" width="44" height="44" class="brand-logo">
         <div class="brand-text">
           <span class="brand-name">PHOENIX INNOVATIVE</span>
           <span class="brand-sub">Computer Education Center</span>
@@ -54,7 +54,7 @@
       <h1 class="display-5 fw-bold text-white mb-2">PROFESSIONAL COURSES</h1>
       <p class="lead text-gold-light mb-2">Learn | Create | Achieve &ndash; Your Career, Our Mission.</p>
       <p class="text-white-50 mb-0 max-w-720">
-        Structured, practical training across Animation, Software, and CAD tracks. (Separate from our independent <a href="internships.html" class="text-gold-light">College Student Internship Programs</a>.)
+        Structured, practical training across creative design, multimedia, software development, and accounting. (Separate from our independent <a href="internships.html" class="text-gold-light">College Student Internship Programs</a>.)
       </p>
     </div>
   </header>
@@ -63,59 +63,20 @@
   <section class="section-padding bg-surface-light">
     <div class="container">
       <div class="row justify-content-center align-items-center g-3 mb-5">
-        <div class="col-lg-auto">
-          <div class="d-flex flex-wrap justify-content-center gap-2" role="tablist" aria-label="Course Categories">
-            <button type="button" class="btn btn-filter active" data-filter="all">All Courses (30)</button>
-            <button type="button" class="btn btn-filter" data-filter="animation">Category A: Animation (8)</button>
-            <button type="button" class="btn btn-filter" data-filter="software">Category B: Software (9)</button>
-            <button type="button" class="btn btn-filter" data-filter="cad">Category C: CAD (13)</button>
-          </div>
-        </div>
-        <div class="col-lg-4 col-md-7">
+        <div class="col-lg-6 col-md-8">
           <div class="input-group course-search-box">
             <span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-muted"></i></span>
-            <input type="search" id="courseSearchInput" class="form-control border-start-0 shadow-none" placeholder="Search courses (e.g. Python, VFX, AutoCAD)..." aria-label="Search courses">
+            <input type="search" id="courseSearchInput" class="form-control border-start-0 shadow-none" placeholder="Search courses (e.g. Graphic Designing, Python, Accounting, VFX)..." aria-label="Search courses">
           </div>
         </div>
       </div>
 
-      <div id="animationCoursesBlock" class="mb-5">
-        <div class="category-header-bar d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
-          <div>
-            <h2 class="h4 fw-bold text-navy mb-0">Category A: Animation Courses</h2>
-            <small class="text-muted">Graphic Designing, Wedding Album, Video Editing, Ad Creation, Short Film Making, VFX &amp; 3D Animation</small>
-          </div>
-          <span class="badge bg-navy text-gold-light rounded-pill px-3 py-2">8 Courses</span>
-        </div>
-        <div id="animationCoursesGrid" class="row g-4"></div>
-      </div>
-
-      <div id="softwareCoursesBlock" class="mb-5">
-        <div class="category-header-bar d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
-          <div>
-            <h2 class="h4 fw-bold text-navy mb-0">Category B: Software Courses</h2>
-            <small class="text-muted">C/C++, Python, Java/C#, UI/UX Design, Data Science, AI/ML, Full Stack, Web Designing &amp; Tally</small>
-          </div>
-          <span class="badge bg-navy text-gold-light rounded-pill px-3 py-2">9 Courses</span>
-        </div>
-        <div id="softwareCoursesGrid" class="row g-4"></div>
-      </div>
-
-      <div id="cadCoursesBlock">
-        <div class="category-header-bar d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
-          <div>
-            <h2 class="h4 fw-bold text-navy mb-0">Category C: CAD Courses</h2>
-            <small class="text-muted">AutoCAD, PRO E, CATIA, ANSYS, ArchiCAD, Inventor, MATLAB, CREO, Revit MEP, STAAD.PRO, Revit Architecture, Primavera &amp; PLC</small>
-          </div>
-          <span class="badge bg-navy text-gold-light rounded-pill px-3 py-2">13 Courses</span>
-        </div>
-        <div id="cadCoursesGrid" class="row g-4"></div>
-      </div>
+      <div id="coursesGrid" class="row g-4"></div>
 
       <div id="noCoursesMessage" class="text-center py-5 d-none">
         <i class="bi bi-search display-5 text-muted mb-3 d-block"></i>
         <h5 class="fw-bold text-navy">No matching courses found</h5>
-        <p class="text-muted mb-3">Try clearing your search or viewing all categories.</p>
+        <p class="text-muted mb-3">Try clearing your search to view all courses.</p>
         <button type="button" id="resetCourseFilterBtn" class="btn btn-phoenix rounded-pill px-4">Show All Courses</button>
       </div>
     </div>
@@ -127,7 +88,7 @@
       <div class="row g-4 pb-4 border-bottom border-light border-opacity-10">
         <div class="col-lg-4">
           <div class="d-flex align-items-center gap-2 mb-3">
-            <img src="assets/logo/logo.svg" alt="Phoenix Innovative Logo" width="40" height="40">
+            <img src="assets/logo/phoenix-logo.jpg" alt="Phoenix Innovative Logo" width="42" height="42" class="brand-logo">
             <div class="brand-text">
               <span class="brand-name">PHOENIX INNOVATIVE</span>
               <span class="brand-sub">Computer Education Center</span>
@@ -149,8 +110,8 @@
         <div class="col-6 col-lg-3">
           <h6 class="fw-bold text-gold-light mb-3">Contact</h6>
           <ul class="list-unstyled footer-links">
-            <li><a href="tel:+917401459087">M. Venkat: 74014 59087</a></li>
             <li><a href="tel:+919942202718">S. Manikandan: 99422 02718</a></li>
+            <li><a href="tel:+917401459087">M. Venkat: 74014 59087</a></li>
             <li><a href="mailto:mkgphoenix@gmail.com">mkgphoenix@gmail.com</a></li>
           </ul>
         </div>
@@ -180,6 +141,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-  <script src="js/script.js?v=20261221"></script>
+  <script src="js/script.js?v=20261222"></script>
 </body>
 </html>

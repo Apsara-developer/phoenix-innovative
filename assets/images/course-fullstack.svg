@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071330"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="540" cy="70" r="110" fill="#38BDF8" fill-opacity="0.16"/>
+  <circle cx="90" cy="300" r="90" fill="#E8C967" fill-opacity="0.1"/>
+  <rect x="135" y="60" width="160" height="158" rx="12" fill="#040817" stroke="#38BDF8" stroke-width="2"/><rect x="345" y="60" width="160" height="158" rx="12" fill="#040817" stroke="#E8C967" stroke-width="2"/><line x1="295" y1="140" x2="345" y2="140" stroke="#25D366" stroke-width="3" stroke-dasharray="5 4"/><text x="165" y="146" fill="#93C5FD" font-family="Consolas, monospace" font-size="22" font-weight="700">UI / API</text><text x="372" y="146" fill="#E8C967" font-family="Consolas, monospace" font-size="22" font-weight="700">DB / App</text>
+  <rect x="36" y="256" width="260" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.1" stroke="#E8C967" stroke-opacity="0.38"/>
+  <text x="54" y="278" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Full Stack Development</text>
+  <text x="38" y="318" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">Frontend, Backend &amp; Databases</text>
+</svg>

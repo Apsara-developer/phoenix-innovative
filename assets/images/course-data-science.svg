@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041C2C"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="540" cy="70" r="110" fill="#2DD4BF" fill-opacity="0.16"/>
+  <circle cx="90" cy="300" r="90" fill="#E8C967" fill-opacity="0.1"/>
+  <rect x="150" y="152" width="42" height="70" rx="6" fill="#2DD4BF"/><rect x="214" y="112" width="42" height="110" rx="6" fill="#38BDF8"/><rect x="278" y="82" width="42" height="140" rx="6" fill="#E8C967"/><rect x="342" y="102" width="42" height="120" rx="6" fill="#F472B6"/><rect x="406" y="62" width="42" height="160" rx="6" fill="#25D366"/>
+  <rect x="36" y="256" width="260" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.1" stroke="#E8C967" stroke-opacity="0.38"/>
+  <text x="54" y="278" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Data Science</text>
+  <text x="38" y="318" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">Analytics &amp; Data Visualization</text>
+</svg>

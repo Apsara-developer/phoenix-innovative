@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060B1E"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <circle cx="540" cy="70" r="110" fill="#EC4899" fill-opacity="0.16"/>
+  <circle cx="90" cy="300" r="90" fill="#E8C967" fill-opacity="0.1"/>
+  <circle cx="250" cy="136" r="62" fill="#EC4899" fill-opacity="0.25" stroke="#EC4899" stroke-width="2"/><circle cx="325" cy="136" r="62" fill="#38BDF8" fill-opacity="0.22" stroke="#38BDF8" stroke-width="2"/><circle cx="395" cy="136" r="62" fill="#E8C967" fill-opacity="0.22" stroke="#E8C967" stroke-width="2"/>
+  <rect x="36" y="256" width="260" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.1" stroke="#E8C967" stroke-opacity="0.38"/>
+  <text x="54" y="278" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700">Visual Effects (VFX)</text>
+  <text x="38" y="318" fill="#CBD5E1" font-family="Segoe UI, sans-serif" font-size="13">Compositing &amp; Color Grading</text>
+</svg>
